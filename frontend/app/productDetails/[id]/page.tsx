@@ -14,9 +14,13 @@ export async function generateStaticParams() {
   ];
 }
 
-export default async function ProductDetailsPage({ params }: { params: { id: string } }) {
-  const awaitedParams = await params;
-  const productId = awaitedParams.id;
+export default async function ProductDetailsPage({ 
+  params 
+}: { 
+  params: Promise<{ id: string }> 
+}) {
+  const { id } = await params;
+  const productId = id;
 
   return (
     <>
