@@ -78,5 +78,3 @@ Navigate to: **http://localhost:3000**
 **Portfolio:** [portfolio-website-omersoyleyen.netlify.app](https://portfolio-website-omersoyleyen.netlify.app/) 
 
 **Email:** omersoyleyen24@outlook.com 
-
-**Sıradaki Adım:** Bu içeriği GitHub'daki `E-Commerce-Next` reponun içindeki `README.md` dosyasıyla değiştirebilirsin. Ayrıca profilindeki **"Bus Reporting Dashboard"**  staj projen için de benzer bir "Case Study" hazırlamamı ister misin?
